@@ -6,7 +6,7 @@
    
 }
 .child-container{
-    width: 400px;
+    width: 300px;
     padding: 20px;
     box-shadow: 0 0 10px rgba(0,0,0,0.9);
     border-radius: 8px;
@@ -17,20 +17,22 @@
 
 }
 .form-group input{
-    display: flex;
-    flex-direction: column;
+    display:flexbox;
+    flex-direction:column;
     gap: 5px;
-    border-radius: 5px;
+    border-radius: 10px;
     width: 100%;
-    height: 30px;
-    background-color: rgb(231, 226, 230);
+    height: 25px;
+    background-color: rgb(237, 205, 230);
 
 }
 button{
     width: 150px;
+    text-align: center;
+    margin-left: 80px;
     padding: 10px;
-    background-color: #3be0c7;
-    color:black;
+    background-color: #080808;
+    color:rgb(243, 241, 241);
     font-size: 16px;
     border: none;
     border-radius: 8px;
@@ -42,5 +44,5 @@ input::placeholder{
 }
 h2{
     text-align: center;
-    color: #f12c64;
+    color: red;
     font-weight: bold;}

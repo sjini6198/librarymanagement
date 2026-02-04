@@ -4,7 +4,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  background: radial-gradient(circle at top, #ffdde1, #fcfafa);
+  background: radial-gradient(circle at top, #e64558, #fcfafa);
 }
 
 /* Table */
@@ -20,7 +20,7 @@
 
 /* Header */
 .neo-table thead {
-  background: linear-gradient(135deg, #ca880e, #3be0c7);
+  background: linear-gradient(135deg, #ca340e, #0c0c0c);
 }
 
 .neo-table th {
@@ -35,7 +35,7 @@
 .neo-table td {
   padding: 16px;
   font-size: 17px;
-  color: #cb4444;
+  color:red;
 }
 
 /* Row styling */
@@ -44,14 +44,14 @@
 }
 
 .neo-table tbody tr:nth-child(even) {
-  background: rgba(90, 57, 235, 0.05);
+  background: rgba(48, 16, 192, 0.05);
 }
 
 /* Hover animation */
 .neo-table tbody tr:hover {
   background: linear-gradient(90deg, #ffe6f2, #ffd1ea);
   transform: scale(1.015);
-  box-shadow: inset 0 0 0 1px rgba(109, 225, 80, 0.3);
+  box-shadow: inset 0 0 0 1px rgba(85, 230, 49, 0.3);
 }
 
 /* Rounded corners fix */

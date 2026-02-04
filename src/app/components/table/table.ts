@@ -10,12 +10,12 @@ import { Component } from '@angular/core';
 export class Table {
    
 products = 
-   [ {name:'jewell',books:'socialogy',author:'john'},
-    {name:'owen',books:'hmt',author:'james'},
-    {name:'brock',books:'fluidmechanics',author:'mike'},
-    {name:'lesnar',books:'thermal',author:'david'},
-    {name:'mvp',books:'cse',author:'robert'},
-    {name:'mark',books:'gate',author:'peter'}
+   [ {name:'Aruna',books:'socialogy',author:'John',rate:250},
+    {name:'Vishva',books:'Teminology',author:'Kenady',rate:500},
+    {name:'icey',books:'Crystal',author:'Mike',rate:150},
+    {name:'Ruba',books:'Account of life',author:'David',rate:350},
+    {name:'Nibi',books:'Truth',author:'Robert',rate:520},
+    {name:'chockey',books:'Gate of live ',author:'Peter',rate:260}
    ]
 
 }

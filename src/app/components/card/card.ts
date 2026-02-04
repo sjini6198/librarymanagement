@@ -11,17 +11,12 @@ export class Card {
   
 
     users = [
-  { name: 'Abi', books: 'social' ,author:'john'},
-  { name: 'Ravi', books: 'hmt',author:'james' },
-  { name: 'Kiran', books: 'Dynamics',author:'smith' },
-  { name: 'Arun', books: 'Backend',author:'david' },
-  { name: 'Vijay', books: 'polity',author:'miller' },
-  { name: 'Suresh', books: 'issue',author:'brown' },
-  { name: 'Manoj', books: 'economics',author:'wilson' },
-  { name: 'Prakash', books: 'statics',author:'allen' },
-  { name: 'Dinesh', books: 'mkt',author:'robert' },
-  { name: 'Saravanan', books: 'dmo',author:'jackson' }
-
+  { number: 5324, name:'jisha', books: 'Childhood' ,author:'Maxim Gorky'},
+  { number: 5854,name: 'Blessy', books: 'A Himalayan love story',author:'Namita' },
+  { number: 5654,name: 'Akil', books: 'Das kapital',author:'karl mark' },
+  { number: 4555,name: 'Ani', books: 'East West',author:'Salman Rush' },
+  { number: 4874,name: 'Nibi', books: 'Chandalika',author:'Tagore' },
+ 
  
   
 ];

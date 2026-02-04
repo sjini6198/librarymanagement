@@ -1,28 +1,28 @@
-.card-cont {
-  min-height: 100vh;
+.card-container {
+  min-height: 80vh;
   display: flex;
   flex-wrap: wrap;
-  gap: 40px;
-  justify-content: center;
-  align-items: center;
+  gap: 20px;
+  justify-content: left;
+  align-items: left;
   padding: 30px;
-  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  background: linear-gradient(135deg, #f1dbde);
 }
 
-/* Card */
+
 .card-jk {
   width: 240px;
   padding: 20px;
   border-radius: 16px;
-  background: linear-gradient(135deg, #c67c14, #3be0c7);
-  color: #fff;
+  background: linear-gradient(135deg, #434140, #04f876);
+  color: #2508df;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
   transition: all 0.3s ease;
   position: relative;
   overflow: hidden;
 }
 
-/* Glow effect */
+
 .card-jk::before {
   content: "";
   position: absolute;
@@ -34,7 +34,7 @@
   transform: rotate(25deg);
 }
 
-/* Hover animation */
+
 .card-jk:hover {
   transform: translateY(-12px) scale(1.03);
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
@@ -57,24 +57,24 @@
 }
 
 .card-info span {
-  font-weight: 600;
+  font-weight: 600px;
 }
 
 /* Button */
 .card-btn {
   margin-top: 18px;
-  width: 100%;
+  width: 100px;
   padding: 10px;
   border: none;
   border-radius: 10px;
-  background: #fff;
+  background: #050404;
   color: #3be0c7;
-  font-weight: 600;
+  font-weight: 60px;
   cursor: pointer;
   transition: all 0.3s ease;
 }
 
 .card-btn:hover {
-  background: #ffe6f2;
+  background: #f9eff4;
   transform: scale(1.05);
 }
